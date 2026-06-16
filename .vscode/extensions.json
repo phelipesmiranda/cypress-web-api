@@ -1,0 +1,8 @@
+{
+  "recommendations": [
+    "CucumberOpen.cucumber-official",
+    "shelex.vscode-cy-helper",
+    "esbenp.prettier-vscode",
+    "dbaeumer.vscode-eslint"
+  ]
+}

@@ -1,0 +1,97 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-error.log*
+
+# Environment
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+!.env.example
+
+# Cypress screenshots
+cypress/screenshots/**
+!cypress/screenshots/
+!cypress/screenshots/.gitkeep
+
+# Cypress videos
+cypress/videos/**
+!cypress/videos/
+!cypress/videos/.gitkeep
+
+# Cypress downloads
+cypress/downloads/**
+!cypress/downloads/
+!cypress/downloads/.gitkeep
+
+# Cypress reports
+cypress/reports/**
+!cypress/reports/
+!cypress/reports/.gitkeep
+
+# Cypress cucumber report folder
+!cypress/reports/cucumber/
+cypress/reports/cucumber/**
+!cypress/reports/cucumber/.gitkeep
+
+# Cypress html report folder
+!cypress/reports/html/
+cypress/reports/html/**
+!cypress/reports/html/.gitkeep
+
+# Cypress cache local
+.cache/
+CypressCache/
+.cypress-cache/
+
+# Logs
+logs/
+*.log
+
+# Coverage
+coverage/
+.nyc_output/
+
+# Build / output
+dist/
+build/
+out/
+
+# Visual Studio local files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# VS Code
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+
+# Local compressed files
+*.zip
+*.rar
+*.7z
+
+# Extra local reports
+mochawesome-report/
+mochawesome.json
+allure-results/
+allure-report/

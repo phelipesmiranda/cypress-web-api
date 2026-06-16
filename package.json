@@ -1,0 +1,48 @@
+{
+  "name": "serverest-cypress-js-tests",
+  "version": "1.0.0",
+  "description": "Projeto de automação Cypress em JavaScript para testes E2E frontend e API da aplicação ServeRest.",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "clean:artifacts": "node scripts/clean-artifacts.js",
+    "cy:verify": "cypress verify",
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "cy:run:chrome": "cypress run --browser chrome",
+    "cy:run:headed": "cypress run --headed --browser chrome",
+    "test": "npm run cy:run",
+    "test:report": "node scripts/run-cypress-with-report.js",
+    "test:frontend": "cypress run --browser chrome --env tags=@frontend",
+    "test:api": "cypress run --browser chrome --env tags=@api",
+    "test:smoke": "cypress run --browser chrome --env tags=@smoke",
+    "test:login": "cypress run --browser chrome --env tags=@login",
+    "test:usuarios": "cypress run --browser chrome --env tags=@usuarios",
+    "test:produtos": "cypress run --browser chrome --env tags=@produtos",
+    "report:open": "node scripts/open-html-report.js",
+    "report:generate": "node scripts/generate-html-report.js"
+  },
+  "devDependencies": {
+    "@badeball/cypress-cucumber-preprocessor": "24.0.1",
+    "@bahmutov/cypress-esbuild-preprocessor": "2.2.8",
+    "cypress": "15.17.0",
+    "esbuild": "0.28.1"
+  },
+  "cypress-cucumber-preprocessor": {
+    "stepDefinitions": [
+      "cypress/e2e/step_definitions/**/*.js"
+    ],
+    "messages": {
+      "enabled": true,
+      "output": "cypress/reports/cucumber/messages.ndjson"
+    },
+    "json": {
+      "enabled": true,
+      "output": "cypress/reports/cucumber/cucumber-report.json"
+    }
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "npm": ">=10.0.0"
+  }
+}
